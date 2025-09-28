@@ -1,0 +1,6 @@
+Rodando com 4 threads
+N=500000 primos=34955 tempo_s=0.0114087
+
+real	0m0.075s
+user	0m0.047s
+sys	0m0.001s

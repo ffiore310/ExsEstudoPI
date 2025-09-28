@@ -1,0 +1,26 @@
+Rodando com 2 thread
+Tempo convolução = 0.0728205s
+Rodando com 4 threads
+Tempo convolução = 0.0375438s
+Rodando com 8 threads
+Tempo convolução = 0.0318266s
+Rodando com 16 threads
+Tempo convolução = 0.0299666s
+
+Pelo seu resultado, o “joelho” da curva está em 4 threads — é o melhor custo-benefício.
+
+Por quê? Vamos medir speedup relativo a 2 threads (baseline 0.0728205 s):
+
+4 threads: 0.0375438 s → 1.94× mais rápido; eficiência ≈ 97% (1.94 / 2).
+
+8 threads: 0.0318266 s → 2.29×; eficiência ≈ 57% (2.29 / 4). Ganho sobre 4 threads é só ~18% dobrando o hardware.
+
+16 threads: 0.0299666 s → 2.43×; eficiência ≈ 30% (2.43 / 8). Ganho sobre 8 threads é ~6% dobrando de novo.
+
+Interpretação:
+
+Sair de 2→4 threads dá quase duplicação de desempenho com ótimo aproveitamento de hardware.
+
+4→8 e 8→16 trazem ganhos marginais (overhead, saturação de memória/cache, fração serial — Amdahl).
+
+✅ Conclusão: use 4 threads como configuração padrão; só vá para 8/16 se você realmente precisa daquele restinho de desempenho e aceita pagar em custo/ocupação de CPU.

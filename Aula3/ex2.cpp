@@ -40,7 +40,7 @@ void produtoTiling(vector<double>& A, vector<double>& B, vector<double>& C, int 
 
         for(int i = 0; i < N; i++){
             double produto = 0.0;
-            for(int j = 0; j < final_do_bloco; j++){
+            for(int j = b; j < final_do_bloco; j++){
                 produto += A[i]*B[j];
             }
             C[i] = produto;

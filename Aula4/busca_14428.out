@@ -1,0 +1,16 @@
+=== Execução da busca linear ===
+=== Busca linear ===
+Tempo de execucao: 0.630885 segundos
+Tentativas: 999999990
+=== Execução da busca aleatoria ===
+=== Busca aleatoria ===
+Tempo de execucao: 14.5497 segundos
+Tentativas: 353802390
+=== Execução da busca hibrida ===
+=== Busca hibrida ===
+Tempo de execucao: 0.492136 segundos
+Tentativas: 11858837
+=== Execução da busca com filtro ===
+=== Busca com filtro ===
+Tempo de execucao: 9.97528 segundos
+Tentativas: 161361185

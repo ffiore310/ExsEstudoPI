@@ -1,0 +1,2 @@
+=== Execução versão ingênua ===
+N=1000000 Bsize=32768 naive_ms=1.96571 tile_ms=1.61757 ok=1

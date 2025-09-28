@@ -1,0 +1,13 @@
+Rodando dynamic
+Rodando com 1 thread
+Total pares = 4998997
+Tempo = 0.0583659s
+Rodando com 2 threads
+Total pares = 4998477
+Tempo = 0.0293911s
+Rodando com 4 threads
+Total pares = 5000318
+Tempo = 0.015219s
+Rodando com 8 threads
+Total pares = 4998373
+Tempo = 0.0159133s
